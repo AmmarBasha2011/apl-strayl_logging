@@ -1,20 +1,20 @@
 {
-  "name": "strayl_logging",
-  "package": "strayl-logging",
-  "version": "1.0.0",
-  "title": "مكتبة strayl_logging — مكتبة strayl_logging للغة APL للغة APL",
-  "description": "مكتبة strayl_logging للغة APL. كلمات عربية للغة APL تلف حزمة strayl_logging.",
-  "entry": "strayl_logging_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "strayl-logging"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "strayl_logging"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-strayl_logging"
+ "name": "strayl_logging",
+ "package": "strayl-logging",
+ "version": "1.0.0",
+ "title": "مكتبة strayl_logging للغة APL",
+ "description": "مكتبة strayl_logging للغة APL. كلمات عربية للغة APL تلف حزمة strayl_logging.",
+ "entry": "strayl_logging_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "strayl-logging"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "strayl_logging"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-strayl_logging"
 }
